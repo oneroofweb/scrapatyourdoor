@@ -249,6 +249,9 @@ html{scroll-padding-top:12px}
 .area-col ul{list-style:none;margin:0;padding:0}
 .area-col li{padding:6px 0;border-bottom:1px dashed var(--line);font-weight:600}
 .area-col li:last-child{border-bottom:0}
+.area-col li a{color:var(--ink);text-decoration-color:var(--yellow);text-decoration-thickness:2px}
+.area-col li a:hover{color:var(--red)}
+.area-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
 
 /* ---------- review ---------- */
 .review-strip{background:var(--ink);color:var(--board-ink);padding:56px 0}

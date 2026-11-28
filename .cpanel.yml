@@ -1,0 +1,7 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/xkgjkrhp/public_html/scrapatyourdoor.in/
+    - /bin/mkdir -p $DEPLOYPATH
+    - /bin/cp -rf index.html 404.html styles.css site.js robots.txt sitemap.xml llms.txt llms-full.txt _headers favicon.svg favicon-48.png apple-touch-icon.png logo-512.png og-image.png $DEPLOYPATH
+    - /bin/cp -rf images scrap-rate-lucknow sell-old-ac-lucknow kabadiwala-near-me-lucknow bulk-scrap-pickup-lucknow kabadiwala-in-gomti-nagar-lucknow kabadiwala-in-indira-nagar-lucknow kabadiwala-in-chinhat-kamta-lucknow kabadiwala-in-aliganj-mahanagar-lucknow $DEPLOYPATH

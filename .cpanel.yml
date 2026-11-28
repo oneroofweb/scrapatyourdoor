@@ -1,6 +1,8 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/xkgjkrhp/public_html/scrapatyourdoor.in/
+    - pwd; ls -ld ../../public_html/scrapatyourdoor.in/ $HOME/public_html/scrapatyourdoor.in/ /home/xkgjkrhp/public_html/scrapatyourdoor.in/ || true
+    - export DEPLOYPATH=../../public_html/scrapatyourdoor.in/
+    - '[ -d "$HOME/public_html/scrapatyourdoor.in/" ] && export DEPLOYPATH="$HOME/public_html/scrapatyourdoor.in/" || true'
     - /bin/cp -Rf index.html 404.html styles.css site.js robots.txt sitemap.xml llms.txt llms-full.txt _headers favicon.svg favicon-48.png apple-touch-icon.png logo-512.png og-image.png $DEPLOYPATH
     - /bin/cp -Rf images scrap-rate-lucknow sell-old-ac-lucknow kabadiwala-near-me-lucknow bulk-scrap-pickup-lucknow kabadiwala-in-gomti-nagar-lucknow kabadiwala-in-indira-nagar-lucknow kabadiwala-in-chinhat-kamta-lucknow kabadiwala-in-aliganj-mahanagar-lucknow $DEPLOYPATH

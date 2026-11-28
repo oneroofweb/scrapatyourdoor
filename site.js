@@ -51,7 +51,16 @@
     }
   }
 
+  function setupPhoneConversionTracking() {
+    document.addEventListener("click", function (event) {
+      const phoneLink = event.target.closest('a[href^="tel:"]');
+      if (!phoneLink || typeof window.gtag_report_conversion !== "function") return;
+      window.gtag_report_conversion();
+    });
+  }
+
   setupMobileMenuClose();
   resolveLocalFolderLinks();
   updateRateDates();
+  setupPhoneConversionTracking();
 })();
